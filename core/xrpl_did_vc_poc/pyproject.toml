@@ -1,0 +1,33 @@
+[project]
+name = "xrpl-did-vc-poc"
+version = "0.1.0"
+description = "XRPL-native DID and W3C Verifiable Credential proof of concept"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "xrpl-py>=4.5.0",
+  "cryptography",
+  "requests",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "pytest-timeout",
+]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --timeout=120"
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+  "integration: requires RUN_XRPL_INTEGRATION=1 and funded XRPL Devnet/Testnet accounts",
+]
