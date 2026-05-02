@@ -4,7 +4,7 @@
 너는 Python backend 개발자다. 목표는 현재 XRPL DID / W3C VC PoC 소스를 기반으로 issuer와 verifier backend에서 재사용 가능한 Python package로 정리하는 것이다.
 
 현재 소스:
-- core/xrpl_did_vc_poc
+- repository root
 - Python 3.12+
 - xrpl-py >= 4.5.0
 - 실제 Devnet/Testnet에서 DIDSet, CredentialCreate, CredentialAccept, CredentialDelete 동작 확인 완료

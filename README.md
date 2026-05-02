@@ -14,7 +14,7 @@ It does not use XRPL Mainnet by default. Testnet and Devnet funds have no real-w
 ## Install
 
 ```bash
-cd core/xrpl_did_vc_poc
+cd "xrpl w3c vc poc"
 pip install -e ".[dev]"
 ```
 

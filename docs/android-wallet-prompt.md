@@ -4,7 +4,7 @@
 너는 Android/Kotlin 개발자다. 목표는 XRPL DID / W3C VC PoC의 Holder 역할을 Android wallet 앱으로 이식하는 것이다.
 
 참고 소스:
-- Python PoC package: core/xrpl_did_vc_poc
+- Python PoC package: repository root
 - 특히 참고할 모듈:
   - did.py
   - crypto.py
